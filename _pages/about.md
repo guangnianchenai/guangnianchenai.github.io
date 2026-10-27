@@ -35,6 +35,8 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 <ul>
 
+  <li><B>2026.10</B>: &nbsp;🎉🎉 One paper has been accepted by IEEE Transactions on Computational Social Systems. Congratulations to Meng Wang and Chenyang!</li>
+
   <li><B>2026.10</B>: Invited to serve as an area chair for ICML 2027.</li>
 
   <li><B>2026.10</B>: &nbsp;🎉🎉 One paper has been accepted by Pattern Recognition. Thanks for all the collaborators.</li>
@@ -158,12 +160,13 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 - Gaichao Li<sup>* </sup>, **Jinsong Chen**<sup>* </sup>, Kun He. [Global-Local Contrastive Graph Transformer for Node Classification](https://ieeexplore.ieee.org/abstract/document/11557163/). **<font color=BlueViolet>IEEE Transactions on Big Data</font>**, **<font color=BlueViolet>2026</font>**.
 
-
 - Gaichao Li<sup>* </sup>, **Jinsong Chen**<sup>* </sup>, Yangzhe Peng, Kun He. [Tokenized Heterogeneous Graph Transformer with Enhanced Local and Global Representation Learning](https://dl.acm.org/doi/10.1145/3794847). **<font color=BlueViolet>ACM Transactions on Knowledge Discovery from Data</font>**, **<font color=BlueViolet>2026</font>**.
 
 - Jianping Zhu, **Jinsong Chen**, Kun He. [TopCon: A Hyperbolic Theme-Aware GNN for Hierarchical and Semantic Representation in Knowledge Graphs](https://ieeexplore.ieee.org/abstract/document/11669935/). **<font color=BlueViolet>IEEE Transactions on Big Data</font>**, **<font color=BlueViolet>2026</font>**.
 
 - Jianping Zhu, **Jinsong Chen**, Kun He. Modeling Hierarchical Knowledge Graphs in Three-Dimensional Spherical Space. **<font color=BlueViolet>International Journal of Human-Computer Interaction</font>**, **<font color=BlueViolet>2026</font>**.
+
+- Meng Wang, Chenyang Li, **Jinsong Chen**, Kun He. WVEphormer: A Flexible Graph Transformer with Multi-type Weighted Virtual Edges. **<font color=BlueViolet>IEEE Transactions on Computational Social Systems</font>**, **<font color=BlueViolet>2026</font>**.
 
 - Jiaxuan Song, Yue Li, Duantengchuan Li, Xiaoguang Wang, Rui Zhang, Hui Zhang, **Jinsong Chen**. [Integrating Deep Clustering and Multi-View Graph Neural Networks for Recommender System](https://www.sciencedirect.com/science/article/pii/S0950705126001929). **<font color=BlueViolet>Knowledge-Based Systems</font>**, **<font color=BlueViolet>2026</font>**.
 
