@@ -166,7 +166,7 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 - Jianping Zhu, **Jinsong Chen**, Kun He. Modeling Hierarchical Knowledge Graphs in Three-Dimensional Spherical Space. **<font color=BlueViolet>International Journal of Human-Computer Interaction</font>**, **<font color=BlueViolet>2026</font>**.
 
-- Meng Wang, Chenyang Li, **Jinsong Chen**, Kun He. WVEphormer: A Flexible Graph Transformer with Multi-type Weighted Virtual Edges. **<font color=BlueViolet>IEEE Transactions on Computational Social Systems</font>**, **<font color=BlueViolet>2026</font>**.
+- Meng Wang, Chenyang Li, **Jinsong Chen**, Kun He. [WVEphormer: A Flexible Graph Transformer with Multi-type Weighted Virtual Edges](https://ieeexplore.ieee.org/document/11773678). **<font color=BlueViolet>IEEE Transactions on Computational Social Systems</font>**, **<font color=BlueViolet>2026</font>**.
 
 - Jiaxuan Song, Yue Li, Duantengchuan Li, Xiaoguang Wang, Rui Zhang, Hui Zhang, **Jinsong Chen**. [Integrating Deep Clustering and Multi-View Graph Neural Networks for Recommender System](https://www.sciencedirect.com/science/article/pii/S0950705126001929). **<font color=BlueViolet>Knowledge-Based Systems</font>**, **<font color=BlueViolet>2026</font>**.
 
