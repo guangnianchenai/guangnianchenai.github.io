@@ -35,6 +35,8 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 <ul>
 
+  <li><B>2026.12</B>: &nbsp;🎉🎉 One paper has been accepted by AAAI 2027. Thanks for all the collaborators.</li>
+
   <li><B>2026.10</B>: &nbsp;🎉🎉 One paper has been accepted by IEEE Transactions on Computational Social Systems. Congratulations to Meng Wang and Chenyang!</li>
 
   <li><B>2026.10</B>: Invited to serve as an area chair for ICML 2027.</li>
@@ -148,6 +150,10 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 # 📖 All Publications 
 ("*": equal contribution; "†": correspondence)
+
+## 2027
+- **Jinsong Chen**, Zhifei Li, Yuxuan Xiong, De Li, Duantengchuan Li, Mingwen Tong. CCT-GT: Cross-view Consistent Token-guided Graph Transformer. **<font color=BlueViolet>AAAI 2027</font>**.
+
 
 ## 2026
 
