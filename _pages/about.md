@@ -35,7 +35,7 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 <ul>
 
-  <li><B>2026.12</B>: &nbsp;🎉🎉 One paper has been accepted by ICLR 2027. Congratulations to Ziyao and Gaichao.</li>
+  <li><B>2026.12</B>: &nbsp;🎉🎉 One paper has been accepted by ICLR 2027. Congratulations to Ziyao and Gaichao!</li>
 
   <li><B>2026.12</B>: &nbsp;🎉🎉 One paper has been accepted by AAAI 2027. Thanks for all the collaborators.</li>
 
