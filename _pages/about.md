@@ -35,6 +35,8 @@ His researches lie at graph representation learning, graph data mining and AI fo
 
 <ul>
 
+  <li><B>2026.12</B>: &nbsp;🎉🎉 One paper has been accepted by ICLR 2027. Congratulations to Ziyao and Gaichao.</li>
+
   <li><B>2026.12</B>: &nbsp;🎉🎉 One paper has been accepted by AAAI 2027. Thanks for all the collaborators.</li>
 
   <li><B>2026.10</B>: &nbsp;🎉🎉 One paper has been accepted by IEEE Transactions on Computational Social Systems. Congratulations to Meng Wang and Chenyang!</li>
@@ -154,6 +156,7 @@ His researches lie at graph representation learning, graph data mining and AI fo
 ## 2027
 - **Jinsong Chen**, Zhifei Li, Yuxuan Xiong, De Li, Duantengchuan Li, Mingwen Tong. CCT-GT: Cross-view Consistent Token-guided Graph Transformer. **<font color=BlueViolet>AAAI 2027</font>**.
 
+- Ziyao Lin, Gaichao Li, **Jinsong Chen**<sup>† </sup>, Kun He. KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination. **<font color=BlueViolet>ICLR 2027</font>**.
 
 ## 2026
 
